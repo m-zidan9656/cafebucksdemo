@@ -1,0 +1,320 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Table Reservations — Cafe Bucks | Melattur Kerala</title>
+  <meta name="description" content="Reserve a table at Cafe Bucks, Melattur. Fill in the quick form and we'll confirm via WhatsApp. Perfect for groups, dates, and special occasions.">
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google.com https://*.googleapis.com https://*.gstatic.com; connect-src 'self' https://wa.me https://*.google.com https://*.googleapis.com; frame-src 'self' https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=()">
+</head>
+<body>
+
+<!-- ── Navbar ── -->
+<nav id="navbar">
+  <div class="container navbar-inner">
+    <a href="index.html" class="navbar-logo" aria-label="Cafe Bucks Home">
+      <div class="navbar-logo-icon" style="background:var(--color-primary);padding:4px;"><img src="images/logo.png" alt="Cafe Bucks Logo" style="width:34px;height:34px;object-fit:contain;"></div>
+      <div>
+        <div class="navbar-logo-text">Cafe Bucks</div>
+        <div class="navbar-logo-tagline">Sip Slow. Live Full.</div>
+      </div>
+    </a>
+    <nav class="navbar-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="reservations.html" class="active">Reservations</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="navbar-actions">
+      <button class="cart-btn" aria-label="View cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count hidden">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu">
+  <nav class="mobile-nav">
+    <a href="index.html">🏠 Home</a>
+    <a href="about.html">📖 About</a>
+    <a href="menu.html">🍽️ Menu</a>
+    <a href="gallery.html">🖼️ Gallery</a>
+    <a href="reservations.html" class="active">📅 Reservations</a>
+    <a href="contact.html">📍 Contact</a>
+  </nav>
+  <div class="mobile-nav-footer">
+    <a href="menu.html" class="btn btn-primary">🛒 Order Now</a>
+    <a href="contact.html" class="btn btn-outline">📍 Contact</a>
+  </div>
+</div>
+
+<!-- ── Page Hero ── -->
+<header class="page-hero">
+  <div class="page-hero-content container">
+    <p class="section-label" style="color:var(--color-secondary)">Reserve a Seat</p>
+    <h1>Book a Table</h1>
+    <p>Plan your visit ahead — we'll confirm your booking on WhatsApp.</p>
+  </div>
+</header>
+
+<!-- ── Booking Form ── -->
+<section class="section">
+  <div class="container">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--sp-12); align-items:start;">
+
+      <!-- Form -->
+      <div class="fade-in">
+        <p class="section-label">Booking Form</p>
+        <h2 class="section-title" style="margin-bottom:var(--sp-3)">Reserve Your Table</h2>
+        <p style="color:#6B5B4E; margin-bottom:var(--sp-8); line-height:1.7;">Fill in the details below. Your booking request will be sent to us on WhatsApp — we'll confirm shortly.</p>
+
+        <div class="form-card">
+          <form id="booking-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="book-name">Full Name *</label>
+              <input type="text" id="book-name" class="form-input" placeholder="Your full name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="book-phone">Mobile Number *</label>
+              <input type="tel" id="book-phone" class="form-input" placeholder="+91 XXXXX XXXXX" required autocomplete="tel">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="book-date">Date *</label>
+                <input type="date" id="book-date" class="form-input" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="book-time">Time *</label>
+                <select id="book-time" class="form-input" required>
+                  <option value="" disabled selected>Select a time</option>
+                  <option>11:00 AM</option>
+                  <option>11:30 AM</option>
+                  <option>12:00 PM</option>
+                  <option>12:30 PM</option>
+                  <option>1:00 PM</option>
+                  <option>1:30 PM</option>
+                  <option>2:00 PM</option>
+                  <option>2:30 PM</option>
+                  <option>3:00 PM</option>
+                  <option>3:30 PM</option>
+                  <option>4:00 PM</option>
+                  <option>4:30 PM</option>
+                  <option>5:00 PM</option>
+                  <option>5:30 PM</option>
+                  <option>6:00 PM</option>
+                  <option>6:30 PM</option>
+                  <option>7:00 PM</option>
+                  <option>7:30 PM</option>
+                  <option>8:00 PM</option>
+                  <option>8:30 PM</option>
+                  <option>9:00 PM</option>
+                  <option>9:30 PM</option>
+                  <option>10:00 PM</option>
+                  <option>10:30 PM</option>
+                  <option>11:00 PM</option>
+                  <option>11:30 PM</option>
+                  <option>12:00 AM</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="book-guests">Number of Guests *</label>
+              <select id="book-guests" class="form-input" required>
+                <option value="" disabled selected>Select guests</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+                <option>9</option>
+                <option>10+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="book-notes">Special Requests (Optional)</label>
+              <textarea id="book-notes" class="form-input" rows="3" placeholder="Any special requirements, allergies, or occasion details…" style="resize:vertical;min-height:90px;height:auto;"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent" style="width:100%; margin-top:var(--sp-2); gap:var(--sp-2);" id="book-submit-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Send Booking via WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Info Panel -->
+      <div class="fade-in">
+        <p class="section-label">Before You Visit</p>
+        <h2 class="section-title" style="margin-bottom:var(--sp-3)">Good to Know</h2>
+        <hr class="divider-accent">
+
+        <div style="display:flex; flex-direction:column; gap:var(--sp-5); margin-bottom:var(--sp-8)">
+          <div style="display:flex; gap:var(--sp-4); align-items:flex-start;">
+            <div class="contact-icon">📅</div>
+            <div>
+              <div style="font-weight:600; color:var(--color-primary); margin-bottom:4px;">Booking Confirmation</div>
+              <p style="font-size:0.9rem; color:#6B5B4E; line-height:1.6;">After submitting, WhatsApp will open with your booking details pre-filled. Simply tap Send — we'll confirm as soon as possible.</p>
+            </div>
+          </div>
+          <div style="display:flex; gap:var(--sp-4); align-items:flex-start;">
+            <div class="contact-icon">👥</div>
+            <div>
+              <div style="font-weight:600; color:var(--color-primary); margin-bottom:4px;">Large Groups</div>
+              <p style="font-size:0.9rem; color:#6B5B4E; line-height:1.6;">For groups of 10 or more, please call us directly at <a href="tel:+919037244143" style="color:var(--color-accent); font-weight:600;">+91 90372 44143</a> so we can arrange seating comfortably.</p>
+            </div>
+          </div>
+          <div style="display:flex; gap:var(--sp-4); align-items:flex-start;">
+            <div class="contact-icon">⏰</div>
+            <div>
+              <div style="font-weight:600; color:var(--color-primary); margin-bottom:4px;">Operating Hours</div>
+              <table class="hours-table">
+                <tr><td>Mon – Thu</td><td>11:00 AM – 1:00 AM</td></tr>
+                <tr><td>Friday</td><td>2:30 PM – 2:00 AM</td></tr>
+                <tr><td>Sat – Sun</td><td>11:00 AM – 2:00 AM</td></tr>
+              </table>
+            </div>
+          </div>
+          <div style="display:flex; gap:var(--sp-4); align-items:flex-start;">
+            <div class="contact-icon">📍</div>
+            <div>
+              <div style="font-weight:600; color:var(--color-primary); margin-bottom:4px;">Location</div>
+              <p style="font-size:0.9rem; color:#6B5B4E; line-height:1.6;">Melattur–Mannarkkad Road, near Varma's Veg Hotel, Melattur, Kerala 679326</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Direct Call CTA -->
+        <div style="background:linear-gradient(135deg, var(--color-primary), #3A2718); border-radius:var(--radius-xl); padding:var(--sp-6); text-align:center; color:#fff;">
+          <p style="color:rgba(255,255,255,0.7); font-size:0.85rem; margin-bottom:var(--sp-3)">Prefer to call?</p>
+          <a href="tel:+919037244143" class="btn btn-accent" style="font-size:1.1rem; padding:16px 32px; display:inline-flex; gap:8px; align-items:center;">
+            📞 +91 90372 44143
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <div class="footer-logo-icon"><img src="images/logo.png" alt="Cafe Bucks Logo" style="width:30px;height:30px;object-fit:contain;"></div>
+          <div><div class="footer-logo-text">Cafe Bucks</div><div class="footer-logo-tagline">Sip Slow. Live Full.</div></div>
+        </div>
+        <p>A premium cafe experience in Melattur, Kerala.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/cafebucks_melattur/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="https://wa.me/919037244143" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="footer-heading">Quick Links</h3>
+        <nav class="footer-links">
+          <a href="index.html">Home</a><a href="about.html">About Us</a><a href="menu.html">Our Menu</a>
+          <a href="gallery.html">Gallery</a><a href="reservations.html">Reservations</a><a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <h3 class="footer-heading">Opening Hours</h3>
+        <div>
+          <div class="footer-hours-row"><span class="footer-hours-day">Mon – Thu</span><span class="footer-hours-time">11AM – 1AM</span></div>
+          <div class="footer-hours-row"><span class="footer-hours-day">Friday</span><span class="footer-hours-time">2:30PM – 2AM</span></div>
+          <div class="footer-hours-row"><span class="footer-hours-day">Sat – Sun</span><span class="footer-hours-time">11AM – 2AM</span></div>
+        </div>
+        <div style="margin-top:var(--sp-4)"><span class="open-closed-badge badge badge-open"><span class="badge-dot"></span>Open Now</span></div>
+      </div>
+      <div>
+        <h3 class="footer-heading">Find Us</h3>
+        <div class="footer-links">
+          <a href="tel:+919037244143" style="display:flex;gap:8px;">📞 +91 90372 44143</a>
+          <a href="mailto:cafebucksmltr@gmail.com">✉️ cafebucksmltr@gmail.com</a>
+          <a href="https://maps.google.com?q=Cafe+Bucks+Melattur" target="_blank" rel="noopener noreferrer">📍 Melattur, Kerala 679326</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Cafe Bucks, Melattur. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.3)">Crafted with ☕ and ❤️</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<div class="float-wrap">
+  <a href="https://wa.me/919037244143" target="_blank" rel="noopener noreferrer" class="float-btn float-wa" aria-label="Chat on WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="float-btn-label">Book via WhatsApp</span>
+  </a>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+// Set min date to today
+const dateInput = document.getElementById('book-date');
+if (dateInput) {
+  const today = new Date().toISOString().split('T')[0];
+  dateInput.min = today;
+  dateInput.value = today;
+}
+
+// Form submission
+document.getElementById('booking-form')?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name   = document.getElementById('book-name').value.trim();
+  const phone  = document.getElementById('book-phone').value.trim();
+  const date   = document.getElementById('book-date').value;
+  const time   = document.getElementById('book-time').value;
+  const guests = document.getElementById('book-guests').value;
+  const notes  = document.getElementById('book-notes').value.trim();
+
+  if (!name || !phone || !date || !time || !guests) {
+    alert('Please fill in all required fields.');
+    return;
+  }
+
+  const dateFormatted = new Date(date).toLocaleDateString('en-IN', {
+    weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+  });
+
+  let lines = [
+    '📅 *Table Booking Request — Cafe Bucks*',
+    '',
+    `*Name:* ${name}`,
+    `*Mobile:* ${phone}`,
+    `*Date:* ${dateFormatted}`,
+    `*Time:* ${time}`,
+    `*Guests:* ${guests}`,
+  ];
+
+  if (notes) lines.push(`*Special Requests:* ${notes}`);
+  lines.push('', '_(Sent from Cafe Bucks website)_');
+
+  const msg = encodeURIComponent(lines.join('\n'));
+  window.open(`https://wa.me/919037244143?text=${msg}`, '_blank');
+});
+</script>
+</body>
+</html>
+
+
